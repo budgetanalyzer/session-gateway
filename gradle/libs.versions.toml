@@ -1,6 +1,6 @@
 [versions]
 java = "25"
-springBoot = "4.1.2"
+springBoot = "4.2.1"
 spotless = "8.10.4"
 checkstyle = "14.3.0"
 googleJavaFormat = "1.32.0"
